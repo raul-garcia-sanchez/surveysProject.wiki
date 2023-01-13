@@ -6,6 +6,7 @@
 * **Blau (#29b6f6)**: PONER PARA QUE LO USAMOS
 * **Blau (#b3e5fc)**: PONER PARA QUE LO USAMOS
 * **Gris (#e0e0e0)**: PONER PARA QUE LO USAMOS
+* **Gris claro (#f9f9f9)**: PONER PARA QUE LO USAMOS
 * **Taronja (#ff9800)**: PONER PARA QUE LO USAMOS
 * **Blanc (#ffff)**: PONER PARA QUE LO USAMOS
 
