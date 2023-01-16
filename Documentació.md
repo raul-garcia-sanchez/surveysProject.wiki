@@ -9,5 +9,18 @@
 * **Gris claro (#f9f9f9)**: PONER PARA QUE LO USAMOS
 * **Taronja (#ff9800)**: PONER PARA QUE LO USAMOS
 * **Blanc (#ffff)**: PONER PARA QUE LO USAMOS
-
+### Base de dades
+![surveys_database](https://user-images.githubusercontent.com/77339246/212715332-264cf579-86a1-4d3a-92e4-8dd316fed27b.png)
+En el disseny de la nostre base de dades consten 9 taules:
+* **Usuaris**: Guardem tots els usuaris de l'aplicació.
+* **Admin**: Desem els usuaris que tenen el rol d'Admin.
+* **Professor**: Desem els usuaris que tenen el rol de Professor.
+* **Alumne**: Desem els usuaris que són alumnes.
+* **Invitacions**: Emmagatzemem l'alumne i la enquesta a la que té accés.
+* **Enquestes**: Emmagatzemem el professor a la que està associada, el títol, la data d'inici i la data a la que es tanca.
+* **Respostes**: Guardem l'enquesta, l'estudiant, la pregunta, la opció i en cas que sigui una resposta de camp obert, emmagatzemarem aquesta resposta.
+* **Preguntes**: Guardem l'enquesta, el títol i si està activa o no.
+* **Opcions**: Guardarem la pregunta.
+* **Opcions Simples**: Guardarem el text de la resposta de les preguntes que siguin radio button/checkboxes/dropdowns.
+* **Opcions Númeriques**: Guardarem el número de satisfacció que seleccioni l'usuari.
 
