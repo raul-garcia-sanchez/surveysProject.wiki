@@ -10,7 +10,7 @@
 * **Taronja (#ff9800)**: PONER PARA QUE LO USAMOS
 * **Blanc (#ffff)**: PONER PARA QUE LO USAMOS
 ### Base de dades
-![surveys_database](https://user-images.githubusercontent.com/77339246/212718897-699bd6dc-ea57-4d02-af7c-eb804a2e0526.png)
+![surveys_database](https://user-images.githubusercontent.com/77339246/212734799-143e3ff6-5362-47c5-a9d8-b686b6b0dce5.png)
 En el disseny de la nostre base de dades consten 9 taules:
 * **Usuaris**: Guardem tots els usuaris de l'aplicació.
 * **Admin**: Desem els usuaris que tenen el rol d'Admin.
