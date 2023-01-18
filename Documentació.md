@@ -24,3 +24,5 @@ En el disseny de la nostre base de dades consten 9 taules:
 * **Opcions Simples**: Guardarem el text de la resposta de les preguntes que siguin radio button/checkboxes/dropdowns.
 * **Opcions Númeriques**: Guardarem el número de satisfacció que seleccioni l'usuari.
 
+### Wireframes
+![Wireframe2](https://user-images.githubusercontent.com/53744490/213296778-3a3bb6c6-3513-4ae4-a656-e1e411a3238e.jpg)
