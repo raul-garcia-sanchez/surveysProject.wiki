@@ -3,12 +3,11 @@
 * En cas de no existir el Courier en el navegador, utilitzem el New Courier.
 * I en cas de no existir cap dels 2, fem servir el Monospace.
 ### La paleta de colors escollida és la següent:
-* **Blau (#29b6f6)**: PONER PARA QUE LO USAMOS
-* **Blau (#b3e5fc)**: PONER PARA QUE LO USAMOS
-* **Gris (#e0e0e0)**: PONER PARA QUE LO USAMOS
-* **Gris claro (#f9f9f9)**: PONER PARA QUE LO USAMOS
-* **Taronja (#ff9800)**: PONER PARA QUE LO USAMOS
-* **Blanc (#ffff)**: PONER PARA QUE LO USAMOS
+* **Blau Fosc (#29b6f6)**: Header i butons de login.
+* **Gris (#e0e0e0)**: Titols de taula i butons admin.
+* **Gris Clar (#e0dfdf)**: Fons de la pagina
+* **Taronja (#ff9800)**: Footer
+* **Blanc (#ffff)**: Fons dels contenidors principals.
 ### Base de dades
 ![surveys_database_good (1) drawio](https://user-images.githubusercontent.com/77339246/213298618-3f2b7995-a28f-4cf0-9b80-b021c6eb703e.png)
 En el disseny de la nostre base de dades consten 9 taules:
