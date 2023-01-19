@@ -7,7 +7,7 @@
 * **Taronja (#ff9800)**: Footer
 * **Blanc (#ffff)**: Fons dels contenidors principals.
 ### Base de dades
-![surveys_database_good (1) drawio](https://user-images.githubusercontent.com/77339246/213298618-3f2b7995-a28f-4cf0-9b80-b021c6eb703e.png)
+![surveys_database_good](https://user-images.githubusercontent.com/77339246/213480474-64a1c586-a1f8-4770-95fc-c7775784c0aa.png)
 En el disseny de la nostre base de dades consten 9 taules:
 * **Usuaris**: Guardem tots els usuaris de l'aplicació (professors i administradors).
 * **Alumne**: Desem els usuaris que són alumnes.
