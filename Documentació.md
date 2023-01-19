@@ -1,7 +1,5 @@
 ### La font de text utilitzada es:
-* Courier
-* En cas de no existir el Courier en el navegador, utilitzem el New Courier.
-* I en cas de no existir cap dels 2, fem servir el Monospace.
+* Arial
 ### La paleta de colors escollida és la següent:
 * **Blau Fosc (#29b6f6)**: Header i butons de login.
 * **Gris (#e0e0e0)**: Titols de taula i butons admin.
