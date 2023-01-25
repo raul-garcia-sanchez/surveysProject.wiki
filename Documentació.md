@@ -1,7 +1,7 @@
 ### La font de text utilitzada es:
 * Arial
 ### La paleta de colors escollida és la següent:
-![paletaDeColores](https://user-images.githubusercontent.com/53744490/214614599-5ac46d0b-7cef-42bf-b4d4-aec36643dae8.png)
+![paletaDeColores](https://user-images.githubusercontent.com/53744490/214615443-e5f86830-1d4b-48e3-8237-6ba293fe50db.png)
 * **Blau Fosc (#29b6f6)**: Header i butons de login.
 * **Gris (#e0e0e0)**: Titols de taula i butons admin.
 * **Gris Clar (#e0dfdf)**: Fons de la pagina
